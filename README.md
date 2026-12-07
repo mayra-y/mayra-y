@@ -1,6 +1,8 @@
-# Mayra Y.
-## Data Analyst
-
+## Mayra Y.
+### Data Analyst | Transforming data into actionable insights
+#### 📊 Business Intelligence | Converting complex data into profitable business outcomes.
+#### 🎯KPI Monitoring | Identifying and tracking core business metrics.
+#### 📈 Developing reports | To streamline data-driven decisions
 
 
 
